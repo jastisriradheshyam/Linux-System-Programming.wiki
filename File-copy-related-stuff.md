@@ -12,4 +12,6 @@ Simple python program to **copy** data from file "foo" to "bar". File operations
 
 
 ### related stuff
-<https://stackoverflow.com/questions/22359359/why-is-open-declared-in-fcntl-h-while-close-is-declared-in-unistd-h>
+[unix - Why is open declared in fcntl.h, while close is declared in unistd.h? - Stack Overflow](https://stackoverflow.com/questions/22359359/why-is-open-declared-in-fcntl-h-while-close-is-declared-in-unistd-h)
+
+[Python os.open() Method](https://www.tutorialspoint.com/python/os_open.htm)
