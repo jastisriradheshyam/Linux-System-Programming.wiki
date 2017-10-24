@@ -11,6 +11,10 @@ This page contains the list of header files details used in the programs include
 1. **Exit function**
 
 ## **stdio.h** : _**C standard buffered input/output**_
+1. **fclose** function
+1. **fopen** function
+1. **fread** function
+1. **fwrite** function
 1. **perror** function
 
 ## **unistd.h** : _**standard symbolic constants and types**_
